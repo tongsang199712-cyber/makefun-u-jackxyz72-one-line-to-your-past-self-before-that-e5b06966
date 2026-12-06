@@ -3,6 +3,7 @@ import { dirname } from "node:path";
 
 // One Line to Your Past Self Before That Trade
 // One line addressed to your past self moments before one specific regretted trade (50x long at 2 a.m.)
+// Note: the entry text below is the exact submission, written verbatim by this program to /output/entry.txt.
 const LINE: string = "Hey, that 50x long you're about to open at 2 a.m. because the chart 'can't go lower'? It can. Close the app, sleep, and keep the money.";
 const MAX_CHARS = 280;
 const OUTPUT_PATH = "/output/entry.txt";
