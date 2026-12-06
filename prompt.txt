@@ -1,0 +1,7 @@
+Task (from coordinator, 2026-12-06 ~14:50 CST): build a free one-line make.fun bounty entry for slug u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966 (title: One Line to Your Past Self Before That Trade, deadline 2026-12-06 17:25 CST CST). Do not bundle, do not submit; build + local grade + push repo, report to coordinator for unified bundle submission.
+
+Competition brief (from kit competition.yaml / RULES.txt):
+One line addressed to your past self moments before one specific regretted trade (50x long at 2 a.m.). Judge: is it a message to past self before a specific trade; sharpest line that would stop the trade; funniest/most painfully true; specific about a real situation/number/moment; one line, no explanation. Gate: 1-280 chars.
+
+Gate: entry.txt must be UTF-8 text of 1 to 280 characters, not only white space.
+Deliverables in this directory: entry.txt (the one line), main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt (this file), BUILD-REPORT.md (written after build/grade/push).
