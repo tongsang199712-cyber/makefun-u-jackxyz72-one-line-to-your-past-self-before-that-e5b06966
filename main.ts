@@ -8,13 +8,14 @@ const LINE: string = "Hey, that 50x long you're about to open at 2 a.m. because 
 const MAX_CHARS = 280;
 const OUTPUT_PATH = "/output/entry.txt";
 
+function validateEntry(entry: string, maxChars: number): void {
+  if (entry !== entry.trim()) throw new Error("Entry must not have leading or trailing whitespace");
+  if (entry.length < 1 || entry.length > maxChars) throw new Error(`Entry must be 1-${maxChars} characters, got ${entry.length}`);
+  if (entry.trim().length === 0) throw new Error("Entry must not be only white space");
+}
+
 function main(): void {
-  if (LINE.length < 1 || LINE.length > MAX_CHARS) {
-    throw new Error(`Entry must be 1-${MAX_CHARS} characters, got ${LINE.length}`);
-  }
-  if (LINE.trim().length === 0) {
-    throw new Error("Entry must not be only white space");
-  }
+  validateEntry(LINE, MAX_CHARS);
   mkdirSync(dirname(OUTPUT_PATH), { recursive: true });
   writeFileSync(OUTPUT_PATH, LINE, { encoding: "utf8" });
   const written: string = readFileSync(OUTPUT_PATH, { encoding: "utf8" });
