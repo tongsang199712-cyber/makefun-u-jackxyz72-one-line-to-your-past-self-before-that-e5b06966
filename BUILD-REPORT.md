@@ -26,7 +26,7 @@
 ## Repo
 
 - URL: https://github.com/tongsang199712-cyber/makefun-u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966
-- Commit SHA: 0ced5c729de2c7317570ee52673aed0871103304 (branch main)
+- Commit SHA: c6c8bea9d14cae63cda0ec1b151bcd8bd480a7fe (branch main; entry+report commit - submit the latest HEAD on main, see coordinator handoff)
 - Files: entry.txt, main.ts (grader entrypoint, writes /output/entry.txt), README.md, LICENSE (MIT), prompt.txt, BUILD-REPORT.md (this file)
 
 ## Handoff for coordinator
